@@ -1,0 +1,7 @@
+app.yaml
+deploy.sh
+personal*
+.venv
+__pycache__
+app_*
+.env
